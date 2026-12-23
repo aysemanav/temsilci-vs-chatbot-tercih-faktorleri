@@ -126,7 +126,7 @@ Diyagramlar [diyagramlar/](https://github.com/aysemanav/temsilci-vs-chatbot-terc
 
 ## Veri Analizi (Google Colab)
 - **Not defteri:** [361526102_Aysemanav_colab_musteri_hizmetleri.ipynb](https://github.com/aysemanav/temsilci-vs-chatbot-tercih-faktorleri/blob/main/361526102_Aysemanav_colab_musteri_hizmetleri.ipynb)
-- **Colab bağlantısı:** https://colab.research.google.com/drive/1dz-7mVTHCUzELm3uhTknfnvKyOnuYSyd?usp=sharing
+- **Colab bağlantısı:** https://colab.research.google.com/drive/1v-Pb_GsZtHa5QvQT7WK9xP95JKkNvggl?usp=sharing
 
 ### Görev dağılımı
 Grup: Bireysel proje. Veri kaynaklarını belirleme, verileri hazırlama, Python ile hesaplama, istatistik testleri, grafik hazırlama, hibrit modeli kodlama, test yazma ve yorumlama çalışmalarının tamamı bana aittir.
@@ -156,6 +156,5 @@ Sistem testleri `sonuc/` klasöründeki çıktıları kontrol eder; bu yüzden �
 ## Sınırlılıklar
 İki veri setinde de "müşteri temsilcisi mi, chatbot mu tercih edersiniz?" sorusu olmadığı için doğrudan tercih oranı hesaplanamadı; tercih için vekil değişkenler kullanıldı. Chatbot ve temsilci ortalamaları farklı kişilere ve farklı sorulara ait olduğundan birbiriyle karşılaştırılmadı. Veriler Türkiye'de toplanmadı (Sri Lanka ve Endonezya kökenli örneklemler) ve örneklemler genç ağırlıklıdır. Ortalamalar ve ilişkiler neden-sonuç ilişkisi kanıtlamaz. Hibrit modelin yönlendirme eşikleri literatüre dayanan tasarım kararlarıdır ve gerçek kullanıcılarla denenmemiştir.
 
-## Durum
 ## Durum
 Proje tamamlanmıştır. Bu depoda proje önerisi, güncel UML diyagramları, Colab not defteri, kaynak kodlar (`proje.py`), PyTest testleri (`test_proje.py`) ve örnek çıktılar (`sonuc/`) yer almaktadır. Veri setleri depoda bulunmaz; yukarıda belirtilen kaynak sayfalarından indirilir.
